@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rescue Earth</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-white text-gray-800">
+
+  <!-- Navbar -->
+  <nav class="bg-green-800 text-white px-4 py-3 flex justify-between items-center sticky top-0 z-50 shadow-lg">
+    <div class="text-2xl font-bold flex items-center">
+      <i class="fas fa-leaf mr-2"></i>
+      Rescue Earth
+    </div>
+    <ul class="hidden md:flex space-x-6">
+      <li><a href="#home" class="hover:text-green-300 transition-colors">Home</a></li>
+      <li><a href="about.html" class="hover:text-green-300 transition-colors">About</a></li>
+      <li><a href="#courses" class="hover:text-green-300 transition-colors">Courses</a></li>
+      <li><a href="#impact" class="hover:text-green-300 transition-colors">Impact</a></li>
+      <li><a href="#donate" class="hover:text-green-300 transition-colors">Donate</a></li>
+      <li><a href="#contact" class="hover:text-green-300 transition-colors">Contact</a></li>
+    </ul>
+    <!-- Mobile menu button -->
+    <button class="md:hidden" onclick="toggleMobileMenu()">
+      <i class="fas fa-bars text-xl"></i>
+    </button>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu" class="hidden bg-green-800 text-white px-4 py-2 md:hidden">
+    <ul class="space-y-2">
+      <li><a href="#home" class="block py-2 hover:text-green-300">Home</a></li>
+      <li><a href="about.html" class="block py-2 hover:text-green-300">About</a></li>
+      <li><a href="#courses" class="block py-2 hover:text-green-300">Courses</a></li>
+      <li><a href="#impact" class="block py-2 hover:text-green-300">Impact</a></li>
+      <li><a href="#donate" class="block py-2 hover:text-green-300">Donate</a></li>
+      <li><a href="#contact" class="block py-2 hover:text-green-300">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section with Background Image -->
+  <section id="home" class="relative bg-cover bg-center py-32 px-4 text-center text-white" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80');">
+    <div class="max-w-4xl mx-auto">
+      <h1 class="text-5xl md:text-7xl font-bold mb-6 animate-fade-in">Restore. Regenerate. Rescue Earth.</h1>
+      <p class="text-xl max-w-2xl mx-auto mb-8 leading-relaxed">Empowering communities with regenerative education and grassroots climate action for a sustainable future.</p>
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <a href="#courses" class="bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-full font-semibold transition-all transform hover:scale-105">
+          <i class="fas fa-graduation-cap mr-2"></i>Explore Courses
+        </a>
+        <a href="#donate" class="bg-white text-green-800 px-8 py-4 rounded-full font-semibold hover:bg-green-100 transition-all transform hover:scale-105">
+          <i class="fas fa-heart mr-2"></i>Join Now
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="py-16 bg-green-50">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid md:grid-cols-4 gap-8 text-center">
+        <div class="bg-white rounded-lg p-6 shadow-lg">
+          <i class="fas fa-users text-4xl text-green-600 mb-4"></i>
+          <h3 class="text-3xl font-bold text-green-800">10,000+</h3>
+          <p class="text-gray-600">Communities Empowered</p>
+        </div>
+        <div class="bg-white rounded-lg p-6 shadow-lg">
+          <i class="fas fa-seedling text-4xl text-green-600 mb-4"></i>
+          <h3 class="text-3xl font-bold text-green-800">50,000</h3>
+          <p class="text-gray-600">Trees Planted</p>
+        </div>
+        <div class="bg-white rounded-lg p-6 shadow-lg">
+          <i class="fas fa-globe text-4xl text-green-600 mb-4"></i>
+          <h3 class="text-3xl font-bold text-green-800">25</h3>
+          <p class="text-gray-600">Countries Reached</p>
+        </div>
+        <div class="bg-white rounded-lg p-6 shadow-lg">
+          <i class="fas fa-certificate text-4xl text-green-600 mb-4"></i>
+          <h3 class="text-3xl font-bold text-green-800">5,000+</h3>
+          <p class="text-gray-600">Certified Graduates</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-20 px-4 bg-white">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold text-center mb-16">About Our Mission</h2>
+      
+      <!-- Our Approach -->
+      <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+        <div>
+          <img src="https://images.unsplash.com/photo-1544027993-37dbfe43562a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Youth environmental education" class="rounded-lg shadow-lg">
+        </div>
+        <div>
+          <h3 class="text-2xl font-semibold mb-6 text-green-800">Our Approach</h3>
+          <p class="mb-6 text-lg leading-relaxed">At Rescue Earth, we believe that the future of our planet lies in the hands of today's youth. As a community-based organization, we are dedicated to creating awareness and promoting sustainable solutions for climate action at the grassroots level.</p>
+          <p class="mb-6 text-lg leading-relaxed">By empowering young people through education and hands-on environmental initiatives, we aim to inspire a generation of leaders who will help protect our environment for generations to come.</p>
+          <p class="mb-6 text-lg leading-relaxed">We are committed to bridging the gap between the past and the future, by helping young minds understand the impacts of climate change while equipping them with the tools they need to take action. Join us as we work towards a healthier, more sustainable planet!</p>
+        </div>
+      </div>
+
+      <!-- Our Vision & Mission -->
+      <div class="grid md:grid-cols-2 gap-12">
+        <div class="bg-green-50 rounded-lg p-8">
+          <div class="flex items-center mb-6">
+            <i class="fas fa-eye text-green-600 text-3xl mr-4"></i>
+            <h3 class="text-2xl font-semibold text-green-800">Our Vision</h3>
+          </div>
+          <p class="text-lg leading-relaxed">We envision a world where young minds are aware of climate change, its challenges, and the solutions they can bring about. A world where environmental sustainability is instilled from a young age, and communities are united in their efforts to protect the planet for future generations.</p>
+        </div>
+        
+        <div class="bg-green-50 rounded-lg p-8">
+          <div class="flex items-center mb-6">
+            <i class="fas fa-bullseye text-green-600 text-3xl mr-4"></i>
+            <h3 class="text-2xl font-semibold text-green-800">Our Mission</h3>
+          </div>
+          <p class="text-lg leading-relaxed">Our mission is to educate and empower the future leaders of Kericho and Bomet Counties to understand and take action against the impacts of climate change. Through education and hands-on environmental activities, we aim to inspire sustainable practices that will contribute to global climate action.</p>
+        </div>
+      </div>
+
+      <!-- Education for Sustainability Section -->
+      <div class="mt-16 bg-white rounded-lg p-8 border-l-4 border-green-600">
+        <h3 class="text-2xl font-semibold mb-6 text-green-800">Education for Sustainability – A Global Agenda for Climate Action</h3>
+        <p class="text-lg leading-relaxed mb-8">We are proud to contribute to the global agenda on climate action through our Climate Awareness and Action Programme, which is centered around the theme of "Education for Sustainability". We partner with local schools to promote active participation in climate action, equipping students with the knowledge and skills they need to tackle environmental challenges.</p>
+        
+        <!-- Programme Impact -->
+        <h4 class="text-xl font-semibold mb-6 text-green-800">Programme Impact</h4>
+        <div class="grid md:grid-cols-3 lg:grid-cols-6 gap-6">
+          <div class="text-center">
+            <i class="fas fa-seedling text-3xl text-green-600 mb-3"></i>
+            <h5 class="text-2xl font-bold text-green-800">1</h5>
+            <p class="text-gray-600 text-sm">Trees Planted</p>
+          </div>
+          <div class="text-center">
+            <i class="fas fa-calendar-alt text-3xl text-green-600 mb-3"></i>
+            <h5 class="text-2xl font-bold text-green-800">1</h5>
+            <p class="text-gray-600 text-sm">Community Events</p>
+          </div>
+          <div class="text-center">
+            <i class="fas fa-school text-3xl text-green-600 mb-3"></i>
+            <h5 class="text-2xl font-bold text-green-800">1</h5>
+            <p class="text-gray-600 text-sm">Partner Schools</p>
+          </div>
+          <div class="text-center">
+            <i class="fas fa-user-graduate text-3xl text-green-600 mb-3"></i>
+            <h5 class="text-2xl font-bold text-green-800">1</h5>
+            <p class="text-gray-600 text-sm">Learners Trained</p>
+          </div>
+          <div class="text-center">
+            <i class="fas fa-chalkboard-teacher text-3xl text-green-600 mb-3"></i>
+            <h5 class="text-2xl font-bold text-green-800">1</h5>
+            <p class="text-gray-600 text-sm">Teachers Engaged</p>
+          </div>
+          <div class="text-center">
+            <i class="fas fa-project-diagram text-3xl text-green-600 mb-3"></i>
+            <h5 class="text-2xl font-bold text-green-800">1</h5>
+            <p class="text-gray-600 text-sm">Projects Established</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Key Focus Areas -->
+      <div class="mt-16">
+        <h3 class="text-2xl font-semibold text-center mb-8 text-green-800">Our Focus Areas</h3>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="text-center">
+            <i class="fas fa-graduation-cap text-4xl text-green-600 mb-4"></i>
+            <h4 class="text-xl font-semibold mb-3">Youth Education</h4>
+            <p class="text-gray-600">Empowering young minds with climate knowledge and environmental awareness</p>
+          </div>
+          <div class="text-center">
+            <i class="fas fa-hands-helping text-4xl text-green-600 mb-4"></i>
+            <h4 class="text-xl font-semibold mb-3">Community Action</h4>
+            <p class="text-gray-600">Grassroots initiatives in Kericho and Bomet Counties for sustainable change</p>
+          </div>
+          <div class="text-center">
+            <i class="fas fa-seedling text-4xl text-green-600 mb-4"></i>
+            <h4 class="text-xl font-semibold mb-3">Environmental Projects</h4>
+            <p class="text-gray-600">Hands-on activities that create lasting environmental impact</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Section -->
+  <section id="courses" class="py-20 px-4 bg-gray-50">
+    <h2 class="text-4xl font-bold text-center mb-16">Our Courses</h2>
+    <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Regenerative agriculture" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-3">Regenerative Systems Design</h3>
+          <p class="text-gray-600 mb-4">Learn to plan and implement regenerative agricultural and ecological systems for your community or organization.</p>
+          <div class="flex items-center justify-between">
+            <span class="text-green-600 font-semibold">12 weeks • Online</span>
+            <a href="#" class="bg-green-600 text-white px-4 py-2 rounded-full hover:bg-green-700 transition-colors">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+        <img src="https://images.unsplash.com/photo-1569163139394-de4e4f43e4e3?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Climate education" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-3">Climate Education Workshop</h3>
+          <p class="text-gray-600 mb-4">Equip yourself and others with practical climate literacy skills and actionable solutions for real impact.</p>
+          <div class="flex items-center justify-between">
+            <span class="text-green-600 font-semibold">6 weeks • Hybrid</span>
+            <a href="#" class="bg-green-600 text-white px-4 py-2 rounded-full hover:bg-green-700 transition-colors">Learn More</a>
+          </div>
+        </div>
+      </div>
+      <div class="bg-white rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+        <img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Community mobilization" class="w-full h-48 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-3">Community Mobilization Training</h3>
+          <p class="text-gray-600 mb-4">Master strategies to inspire, mobilize, and coordinate grassroots volunteers for environmental projects.</p>
+          <div class="flex items-center justify-between">
+            <span class="text-green-600 font-semibold">8 weeks • In-person</span>
+            <a href="#" class="bg-green-600 text-white px-4 py-2 rounded-full hover:bg-green-700 transition-colors">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Impact Section -->
+  <section id="impact" class="py-20 px-4 bg-green-700 text-white">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl font-bold text-center mb-16">Our Global Impact</h2>
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h3 class="text-2xl font-semibold mb-6">Transforming Communities Worldwide</h3>
+          <p class="mb-6 text-lg leading-relaxed">From reforestation projects in Kenya to urban farming initiatives in Detroit, our graduates are creating lasting change in their communities.</p>
+          <div class="space-y-4">
+            <div class="flex items-center">
+              <i class="fas fa-map-marker-alt text-green-300 mr-3"></i>
+              <span>Active projects in 25 countries</span>
+            </div>
+            <div class="flex items-center">
+              <i class="fas fa-leaf text-green-300 mr-3"></i>
+              <span>1.2M tons of CO2 sequestered annually</span>
+            </div>
+            <div class="flex items-center">
+              <i class="fas fa-water text-green-300 mr-3"></i>
+              <span>500+ watersheds restored</span>
+            </div>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <img src="https://images.unsplash.com/photo-1574263867128-a3d5c1b1deaa?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Tree planting" class="rounded-lg">
+          <img src="https://images.unsplash.com/photo-1542838132-92c53300491e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Community garden" class="rounded-lg">
+          <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Solar panels" class="rounded-lg">
+          <img src="https://images.unsplash.com/photo-1473773508845-188df298d2d1?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Clean water" class="rounded-lg">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Section -->
+  <section class="py-16 bg-green-50">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h2 class="text-3xl font-bold mb-4">Stay Connected</h2>
+      <p class="text-gray-600 mb-8">Get the latest updates on our courses, impact stories, and climate action opportunities.</p>
+      <form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+        <input type="email" placeholder="Enter your email" class="flex-1 px-4 py-3 border border-gray-300 rounded-full focus:outline-none focus:ring-2 focus:ring-green-500">
+        <button type="submit" class="bg-green-600 text-white px-6 py-3 rounded-full hover:bg-green-700 transition-colors">
+          <i class="fas fa-paper-plane mr-2"></i>Subscribe
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Donate Section -->
+  <section id="donate" class="py-20 px-4 bg-gradient-to-r from-green-600 to-green-800 text-white text-center">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl font-bold mb-6">Support Our Mission</h2>
+      <p class="text-xl mb-8 max-w-2xl mx-auto leading-relaxed">Your donations empower communities with regenerative education, landscape restoration, and climate action programs that build a sustainable future for all.</p>
+      <div class="grid md:grid-cols-3 gap-6 mb-8">
+        <div class="bg-white bg-opacity-20 rounded-lg p-6">
+          <h3 class="text-2xl font-bold mb-2">$25</h3>
+          <p>Plants 10 trees</p>
+        </div>
+        <div class="bg-white bg-opacity-20 rounded-lg p-6">
+          <h3 class="text-2xl font-bold mb-2">$100</h3>
+          <p>Sponsors a student</p>
+        </div>
+        <div class="bg-white bg-opacity-20 rounded-lg p-6">
+          <h3 class="text-2xl font-bold mb-2">$500</h3>
+          <p>Funds a community project</p>
+        </div>
+      </div>
+      <a href="#" class="bg-white text-green-800 px-8 py-4 rounded-full font-semibold hover:bg-green-100 transition-all transform hover:scale-105 inline-block">
+        <i class="fas fa-heart mr-2"></i>Donate Now
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 px-4 bg-white">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl font-bold mb-16 text-center">Get In Touch</h2>
+      <div class="grid md:grid-cols-2 gap-12">
+        <div>
+          <h3 class="text-2xl font-semibold mb-6">Contact Information</h3>
+          <div class="space-y-4">
+            <div class="flex items-center">
+              <i class="fas fa-map-marker-alt text-green-600 text-xl mr-4"></i>
+              <span>123 Green Street, Earth City, EC 12345</span>
+            </div>
+            <div class="flex items-center">
+              <i class="fas fa-phone text-green-600 text-xl mr-4"></i>
+              <span>+1 (555) 123-EARTH</span>
+            </div>
+            <div class="flex items-center">
+              <i class="fas fa-envelope text-green-600 text-xl mr-4"></i>
+              <span>hello@rescueearth.org</span>
+            </div>
+          </div>
+          <div class="mt-8">
+            <h4 class="text-lg font-semibold mb-4">Follow Us</h4>
+            <div class="flex space-x-4">
+              <a href="#" class="text-green-600 hover:text-green-800 text-2xl"><i class="fab fa-facebook"></i></a>
+              <a href="#" class="text-green-600 hover:text-green-800 text-2xl"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="text-green-600 hover:text-green-800 text-2xl"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="text-green-600 hover:text-green-800 text-2xl"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+        </div>
+        <div>
+          <form class="space-y-6">
+            <div>
+              <label class="block text-sm font-medium mb-2">Your Name</label>
+              <input type="text" class="w-full border border-gray-300 px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-2">Your Email</label>
+              <input type="email" class="w-full border border-gray-300 px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-2">Subject</label>
+              <input type="text" class="w-full border border-gray-300 px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500">
+            </div>
+            <div>
+              <label class="block text-sm font-medium mb-2">Your Message</label>
+              <textarea rows="4" class="w-full border border-gray-300 px-4 py-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"></textarea>
+            </div>
+            <button type="submit" class="bg-green-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-green-700 transition-colors w-full">
+              <i class="fas fa-paper-plane mr-2"></i>Send Message
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Section -->
+  <section class="py-20 px-4 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div class="order-2 md:order-1">
+          <div class="aspect-video rounded-lg overflow-hidden shadow-lg">
+            <iframe 
+              class="w-full h-full" 
+              src="https://www.youtube.com/embed/mHIMZfpMhjU" 
+              title="Climate Action Video" 
+              frameborder="0" 
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+        <div class="order-1 md:order-2">
+          <h2 class="text-3xl font-bold mb-6 text-green-800">Empowering Tomorrow's Climate Leaders</h2>
+          <p class="mb-6 text-lg leading-relaxed">The urgency of addressing climate change cannot be overstated. As we witness rising temperatures, shifting weather patterns, and the growing scarcity of resources, it's essential to prepare our future leaders to face these challenges. Our approach of working directly with the community and community schools allows us to reach young minds where they are - empowering them to not only understand the urgent need for climate action but also actively contribute to environmental restoration efforts.</p>
+          <p class="mb-6 text-lg leading-relaxed">Through hands-on initiatives like tree planting, waste management, and community gardening, we aim to instill a sense of responsibility and ownership in the youth.</p>
+          <p class="text-lg leading-relaxed font-semibold text-green-700">The youth of today will inherit the consequences of our actions, but they can also be the ones to change the course of the future - if they're given the right tools and opportunities to lead.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-green-800 text-white py-12">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="grid md:grid-cols-4 gap-8">
+        <div>
+          <h3 class="text-xl font-bold mb-4 flex items-center">
+            <i class="fas fa-leaf mr-2"></i>Rescue Earth
+          </h3>
+          <p class="text-green-200">Empowering communities with regenerative education for a sustainable future.</p>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Quick Links</h4>
+          <ul class="space-y-2 text-green-200">
+            <li><a href="#about" class="hover:text-white">About Us</a></li>
+            <li><a href="#courses" class="hover:text-white">Courses</a></li>
+            <li><a href="#impact" class="hover:text-white">Impact</a></li>
+            <li><a href="#contact" class="hover:text-white">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Programs</h4>
+          <ul class="space-y-2 text-green-200">
+            <li><a href="#" class="hover:text-white">Regenerative Design</a></li>
+            <li><a href="#" class="hover:text-white">Climate Education</a></li>
+            <li><a href="#" class="hover:text-white">Community Training</a></li>
+            <li><a href="#" class="hover:text-white">Certification</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="font-semibold mb-4">Resources</h4>
+          <ul class="space-y-2 text-green-200">
+            <li><a href="#" class="hover:text-white">Blog</a></li>
+            <li><a href="#" class="hover:text-white">Research</a></li>
+            <li><a href="#" class="hover:text-white">Downloads</a></li>
+            <li><a href="#" class="hover:text-white">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-green-700 mt-8 pt-8 text-center text-green-200">
+        <p>&copy; 2025 Rescue Earth. All rights reserved. | Privacy Policy | Terms of Service</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMobileMenu() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('hidden');
+    }
+
+    // Smooth scrolling for navigation links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+        }
+      });
+    });
+
+    // Close mobile menu when clicking on a link
+    document.querySelectorAll('#mobileMenu a').forEach(link => {
+      link.addEventListener('click', () => {
+        document.getElementById('mobileMenu').classList.add('hidden');
+      });
+    });
+  </script>
+
+</body>
+</html>
